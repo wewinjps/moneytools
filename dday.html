@@ -35,7 +35,7 @@
 <div>남은 일수<b id="left">—</b></div>
 <div>주 단위<b id="weeks">—</b></div>
 <div>100일째 되는 날<b id="hundred">—</b></div>
-<div>1년 뒤<b id="year">—</b></div>
+<div>1년 뒤<b id="year">—</div>
 </div></div>
 </div>
 <h2 class="sec">이 계산기가 하는 일</h2>
@@ -63,7 +63,7 @@
 </div></footer>
 <script>
 function n(id){var v=document.getElementById(id).value.replace(/[^0-9.\-]/g,'');return parseFloat(v)||0;}
-function w(id,v){document.getElementById(id).textContent=v;}
+function w(id,v){var e=document.getElementById(id); if(e){e.textContent=v;}}
 function money(v){return Math.round(v).toLocaleString('ko-KR')+'원';}
 function pct(v){return (v*100).toFixed(1)+'%';}
 

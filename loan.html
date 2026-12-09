@@ -64,7 +64,7 @@
 </div></footer>
 <script>
 function n(id){var v=document.getElementById(id).value.replace(/[^0-9.\-]/g,'');return parseFloat(v)||0;}
-function w(id,v){document.getElementById(id).textContent=v;}
+function w(id,v){var e=document.getElementById(id); if(e){e.textContent=v;}}
 function money(v){return Math.round(v).toLocaleString('ko-KR')+'원';}
 function pct(v){return (v*100).toFixed(1)+'%';}
 
@@ -76,7 +76,7 @@ function calc(){
  var pay2=P/m+P*r;
  var payB=P*r2/(1-Math.pow(1+r2,-m));
  var int2=payB*m-P;
- w('pay',money(pay)); w('total',money(total)); w('int1',money(int1)); w('pay2',money(pay2));
+ w('pay',money(pay)); w('int1',money(int1)); w('pay2',money(pay2));
  w('int2',money(int2)); w('save',money(int1-int2));
  w('sub','총 상환액 '+money(total)+' · 기간 '+m+'개월');
  var wr=document.getElementById('warn');

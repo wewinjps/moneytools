@@ -68,7 +68,7 @@
 </div></footer>
 <script>
 function n(id){var v=document.getElementById(id).value.replace(/[^0-9.\-]/g,'');return parseFloat(v)||0;}
-function w(id,v){document.getElementById(id).textContent=v;}
+function w(id,v){var e=document.getElementById(id); if(e){e.textContent=v;}}
 function money(v){return Math.round(v).toLocaleString('ko-KR')+'원';}
 function pct(v){return (v*100).toFixed(1)+'%';}
 
