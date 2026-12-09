@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D-day·날짜 계산기 — 무료 계산기 | 머니아카이브랩</title>
+<meta name="description" content="두 날짜 사이의 일수, D-day, 영업일 기준 기한을 계산합니다.">
+<link rel="canonical" href="https://wewinjps.github.io/moneytools/dday.html">
+<meta property="og:title" content="D-day·날짜 계산기 — 무료 계산기 | 머니아카이브랩">
+<meta property="og:description" content="두 날짜 사이의 일수, D-day, 영업일 기준 기한을 계산합니다.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/moneytools/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"D-day·날짜 계산기","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/moneytools/"><span class="mark">MA</span><span><b>머니아카이브랩 무료 계산기</b><span>MoneyArchiveLab tools</span></span></a>
+<nav><a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">템플릿</a></nav>
+</div></header>
+<main class="wrap">
+<div class="hero"><div class="badge">무료 · 가입 없이 · 내 기기에서만 계산</div>
+<h1>D-day·날짜 계산기</h1><p>두 날짜 사이의 일수, D-day, 영업일 기준 기한을 계산합니다.</p></div>
+
+<div class="calc"><h2>D-day·날짜 계산</h2>
+<div class="row">
+<div><label>기준일</label><input id="from" type="date" onchange="calc()"></div>
+<div><label>목표일</label><input id="to" type="date" onchange="calc()"></div>
+</div>
+<div class="row">
+<div><label>계산 기준</label><select id="mode" onchange="calc()"><option value="days">달력일</option><option value="biz">영업일(주말 제외)</option></select></div>
+<div><label>기념일 이름 (선택)</label><input id="label" type="text" placeholder="마감일" oninput="calc()"></div>
+</div>
+<div class="out"><div class="lab">D-day</div><div class="big" id="dday">—</div><div class="sub" id="sub"></div>
+<div class="split">
+<div>남은 일수<b id="left">—</b></div>
+<div>주 단위<b id="weeks">—</b></div>
+<div>100일째 되는 날<b id="hundred">—</b></div>
+<div>1년 뒤<b id="year">—</b></div>
+</div></div>
+</div>
+<h2 class="sec">이 계산기가 하는 일</h2>
+<p>공모전 마감, 납품 기한, 계약 갱신일처럼 <b>날짜에서 날짜를 빼는 일</b>은 매달 생깁니다. 달력일과 영업일을 구분해서 보여 줍니다.</p>
+<ul>
+<li><b>영업일</b> — 토·일을 제외합니다. 공휴일은 포함되지 않으니 보수적으로 하루이틀 더 잡으세요.</li>
+<li><b>100일째 되는 날</b> — 계약 시작일 기준 기념일·환불 기한 계산에 씁니다.</li>
+<li><b>D-day 표기</b> — 목표일이 지났으면 D+n, 남았으면 D−n으로 표시합니다.</li>
+</ul>
+
+<div class="upsell">
+<div class="k">이 계산기와 같은 숫자를 매달 관리한다면</div>
+<h3>프리랜서 운영 OS 2027</h3>
+<p>고객·프로젝트·인보이스·시간을 한 화면에 모으고, 이번 달 수금·미수금·남은 판매 시간을 자동으로 봅니다. 대시보드 + 엑셀 7탭 + 노션 키트 + 플레이북 12장.</p>
+<div class="btns">
+<a class="btn" href="https://moneyarchivelab.gumroad.com/l/freelancer-operations-os-2027" rel="noopener">Gumroad $12</a>
+<a class="btn alt" href="https://ctee.kr/item/store/121483" rel="noopener">크티 12,900원</a>
+<a class="btn alt" href="https://moneyarchivelab.gumroad.com/l/ai-prompt-master-pack-100" rel="noopener">AI 프롬프트 100 · $9</a>
+</div></div>
+<div class="toolnav"><a href="/moneytools/margin.html">마진·수수료 계산기</a><a href="/moneytools/delivery.html">배달앱 정산 계산기</a><a href="/moneytools/freelance-tax.html">프리랜서 3.3%·부가세 계산기</a><a href="/moneytools/loan.html">대출 상환·대환 계산기</a><a href="/moneytools/youtube.html">유튜브 수익 추정 계산기</a><a href="/moneytools/image.html">이미지 압축·리사이즈</a><a href="/moneytools/text-count.html">글자수·바이트 계산기</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">Gumroad</a><a href="https://ctee.kr/place/moneyarchivelab" rel="noopener">크티</a>
+<p>© 2026 MoneyArchiveLab. 계산 결과는 참고용이며, 세금·수수료·금리는 실제 계약 조건에 따라 달라집니다. 이 사이트는 입력값을 서버로 보내지 않습니다.</p>
+</div></footer>
+<script>
+function n(id){var v=document.getElementById(id).value.replace(/[^0-9.\-]/g,'');return parseFloat(v)||0;}
+function w(id,v){document.getElementById(id).textContent=v;}
+function money(v){return Math.round(v).toLocaleString('ko-KR')+'원';}
+function pct(v){return (v*100).toFixed(1)+'%';}
+
+(function(){
+ var today=new Date();
+ document.getElementById('from').value=today.toISOString().slice(0,10);
+ var t2=new Date(today.getTime()+30*86400000);
+ document.getElementById('to').value=t2.toISOString().slice(0,10);
+})();
+function calc(){
+ var f=document.getElementById('from').value, t=document.getElementById('to').value;
+ if(!f||!t){return;}
+ var a=new Date(f+'T00:00:00'), b=new Date(t+'T00:00:00');
+ var days=Math.round((b-a)/86400000);
+ var biz=0;
+ if(days>0){ for(var d=1;d<=days;d++){var x=new Date(a.getTime()+d*86400000); if(x.getDay()!==0&&x.getDay()!==6){biz++;}} }
+ else if(days<0){ for(var d=-1;d>=days;d--){var x=new Date(a.getTime()+d*86400000); if(x.getDay()!==0&&x.getDay()!==6){biz--;}} }
+ var mode=document.getElementById('mode').value;
+ var n1 = mode==='biz'?biz:days;
+ var label=document.getElementById('label').value||'D-day';
+ w('dday',(n1>=0?'D−':'D+')+Math.abs(n1));
+ w('left',Math.abs(n1)+'일 '+(n1>=0?'남음':'지남'));
+ w('weeks',(Math.abs(n1)/7).toFixed(1)+'주');
+ var h=new Date(a.getTime()+99*86400000);
+ w('hundred',h.toISOString().slice(0,10));
+ var y=new Date(a.getTime()); y.setFullYear(y.getFullYear()+1);
+ w('year',y.toISOString().slice(0,10));
+ document.getElementById('sub').textContent=label+' · '+f+' → '+t+(mode==='biz'?' (영업일 기준)':'');
+}
+calc();
+</script>
+</body></html>

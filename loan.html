@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출 상환·대환 계산기 — 무료 계산기 | 머니아카이브랩</title>
+<meta name="description" content="원리금균등과 원금균등을 비교하고, 금리 인하·대환으로 아끼는 이자를 계산합니다.">
+<link rel="canonical" href="https://wewinjps.github.io/moneytools/loan.html">
+<meta property="og:title" content="대출 상환·대환 계산기 — 무료 계산기 | 머니아카이브랩">
+<meta property="og:description" content="원리금균등과 원금균등을 비교하고, 금리 인하·대환으로 아끼는 이자를 계산합니다.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/moneytools/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"대출 상환·대환 계산기","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/moneytools/"><span class="mark">MA</span><span><b>머니아카이브랩 무료 계산기</b><span>MoneyArchiveLab tools</span></span></a>
+<nav><a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">템플릿</a></nav>
+</div></header>
+<main class="wrap">
+<div class="hero"><div class="badge">무료 · 가입 없이 · 내 기기에서만 계산</div>
+<h1>대출 상환·대환 계산기</h1><p>원리금균등과 원금균등을 비교하고, 금리 인하·대환으로 아끼는 이자를 계산합니다.</p></div>
+
+<div class="calc"><h2>대출 상환 비교</h2>
+<div class="row">
+<div><label>대출 금액 (원)</label><input id="p" type="number" value="30000000" oninput="calc()"></div>
+<div><label>연 이자율 (%)</label><input id="r" type="number" value="5.2" step="0.01" oninput="calc()"></div>
+</div>
+<div class="row">
+<div><label>기간 (개월)</label><input id="m" type="number" value="60" oninput="calc()"></div>
+<div><label>인하 후 금리 (%)</label><input id="r2" type="number" value="4.2" step="0.01" oninput="calc()"></div>
+</div>
+<div class="out"><div class="lab">원리금균등 월 상환액</div><div class="big" id="pay">—</div><div class="sub" id="sub"></div>
+<div class="split">
+<div>총 이자<b id="int1">—</b></div>
+<div>원금균등 첫 달<b id="pay2">—</b></div>
+<div>금리 인하 시 총 이자<b id="int2">—</b></div>
+<div>인하로 아끼는 이자<b id="save">—</b></div>
+</div></div>
+<div class="alert" id="warn" style="display:none"></div>
+</div>
+<h2 class="sec">이 계산기가 하는 일</h2>
+<p>같은 금액·같은 금리라도 <b>원리금균등</b>(매달 같은 금액)과 <b>원금균등</b>(원금을 똑같이 나누고 이자를 얹음)은 총이자가 다릅니다. 원금균등이 총이자는 적지만 초반 부담이 큽니다.</p>
+<ul>
+<li><b>대환 판단</b> — 금리를 1%p 낮췄을 때 아끼는 이자가 중도상환수수료·인지세보다 큰지 비교하세요.</li>
+<li><b>기간을 줄이는 효과</b> — 기간을 60개월에서 48개월로 줄이면 월 부담은 늘지만 총이자는 크게 줄어듭니다.</li>
+<li><b>실제 조건 확인</b> — 변동금리·거치기간·중도상환수수료는 계산에 포함되지 않습니다. 은행 상환계산기와 함께 보세요.</li>
+</ul>
+
+<div class="upsell">
+<div class="k">이 계산기와 같은 숫자를 매달 관리한다면</div>
+<h3>프리랜서 운영 OS 2027</h3>
+<p>고객·프로젝트·인보이스·시간을 한 화면에 모으고, 이번 달 수금·미수금·남은 판매 시간을 자동으로 봅니다. 대시보드 + 엑셀 7탭 + 노션 키트 + 플레이북 12장.</p>
+<div class="btns">
+<a class="btn" href="https://moneyarchivelab.gumroad.com/l/freelancer-operations-os-2027" rel="noopener">Gumroad $12</a>
+<a class="btn alt" href="https://ctee.kr/item/store/121483" rel="noopener">크티 12,900원</a>
+<a class="btn alt" href="https://moneyarchivelab.gumroad.com/l/ai-prompt-master-pack-100" rel="noopener">AI 프롬프트 100 · $9</a>
+</div></div>
+<div class="toolnav"><a href="/moneytools/margin.html">마진·수수료 계산기</a><a href="/moneytools/delivery.html">배달앱 정산 계산기</a><a href="/moneytools/freelance-tax.html">프리랜서 3.3%·부가세 계산기</a><a href="/moneytools/youtube.html">유튜브 수익 추정 계산기</a><a href="/moneytools/image.html">이미지 압축·리사이즈</a><a href="/moneytools/text-count.html">글자수·바이트 계산기</a><a href="/moneytools/dday.html">D-day·날짜 계산기</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">Gumroad</a><a href="https://ctee.kr/place/moneyarchivelab" rel="noopener">크티</a>
+<p>© 2026 MoneyArchiveLab. 계산 결과는 참고용이며, 세금·수수료·금리는 실제 계약 조건에 따라 달라집니다. 이 사이트는 입력값을 서버로 보내지 않습니다.</p>
+</div></footer>
+<script>
+function n(id){var v=document.getElementById(id).value.replace(/[^0-9.\-]/g,'');return parseFloat(v)||0;}
+function w(id,v){document.getElementById(id).textContent=v;}
+function money(v){return Math.round(v).toLocaleString('ko-KR')+'원';}
+function pct(v){return (v*100).toFixed(1)+'%';}
+
+function calc(){
+ var P=n('p'),r=n('r')/100/12,m=n('m'),r2=n('r2')/100/12;
+ if(m<=0){return;}
+ var pay=P*r/(1-Math.pow(1+r,-m));
+ var total=pay*m, int1=total-P;
+ var pay2=P/m+P*r;
+ var payB=P*r2/(1-Math.pow(1+r2,-m));
+ var int2=payB*m-P;
+ w('pay',money(pay)); w('total',money(total)); w('int1',money(int1)); w('pay2',money(pay2));
+ w('int2',money(int2)); w('save',money(int1-int2));
+ w('sub','총 상환액 '+money(total)+' · 기간 '+m+'개월');
+ var wr=document.getElementById('warn');
+ if(int1-int2>0){wr.style.display='block';wr.textContent='금리를 '+(n('r')-n('r2')).toFixed(2)+'%p 낮추면 총 이자가 '+money(int1-int2)+' 줄어듭니다. 중도상환수수료가 이보다 작으면 대환이 유리합니다.';}
+ else {wr.style.display='none';}
+}
+calc();
+</script>
+</body></html>

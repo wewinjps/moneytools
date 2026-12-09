@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배달앱 정산 계산기 — 무료 계산기 | 머니아카이브랩</title>
+<meta name="description" content="배달앱 수수료·광고비·포장비를 넣고 실제 입금액과 건당 순이익을 확인하세요.">
+<link rel="canonical" href="https://wewinjps.github.io/moneytools/delivery.html">
+<meta property="og:title" content="배달앱 정산 계산기 — 무료 계산기 | 머니아카이브랩">
+<meta property="og:description" content="배달앱 수수료·광고비·포장비를 넣고 실제 입금액과 건당 순이익을 확인하세요.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/moneytools/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"배달앱 정산 계산기","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/moneytools/"><span class="mark">MA</span><span><b>머니아카이브랩 무료 계산기</b><span>MoneyArchiveLab tools</span></span></a>
+<nav><a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">템플릿</a></nav>
+</div></header>
+<main class="wrap">
+<div class="hero"><div class="badge">무료 · 가입 없이 · 내 기기에서만 계산</div>
+<h1>배달앱 정산 계산기</h1><p>배달앱 수수료·광고비·포장비를 넣고 실제 입금액과 건당 순이익을 확인하세요.</p></div>
+
+<div class="calc"><h2>배달앱 정산</h2>
+<div class="row">
+<div><label>주문 금액 (원)</label><input id="order" type="number" value="23000" oninput="calc()"></div>
+<div><label>중개 수수료 (%)</label><input id="fee" type="number" value="12" step="0.1" oninput="calc()"></div>
+</div>
+<div class="row">
+<div><label>결제·플랫폼 부가 (%)</label><input id="etc" type="number" value="3" step="0.1" oninput="calc()"></div>
+<div><label>배달비 부담 (원)</label><input id="delivery" type="number" value="2900" oninput="calc()"></div>
+</div>
+<div class="row">
+<div><label>원가 (식자재·포장, 원)</label><input id="cost" type="number" value="9000" oninput="calc()"></div>
+<div><label>광고비 (건당, 원)</label><input id="ad" type="number" value="800" oninput="calc()"></div>
+</div>
+<div class="out"><div class="lab">실제 입금액</div><div class="big" id="net">—</div><div class="sub" id="sub"></div>
+<div class="split">
+<div>건당 순이익<b id="profit">—</b></div>
+<div>마진율<b id="rate">—</b></div>
+<div>수수료 합계<b id="fees">—</b></div>
+<div>하루 20건 월 순이익<b id="month">—</b></div>
+</div></div>
+<div class="alert" id="warn" style="display:none"></div>
+</div>
+<h2 class="sec">이 계산기가 하는 일</h2>
+<p>배달앱 정산은 "주문금액 − 수수료"로 끝나지 않습니다. 결제 대행, 플랫폼 부가, 배달비 부담, 광고비, 포장 원가가 모두 빠집니다. 이 계산기는 그 다섯 가지를 한 번에 넣고 <b>통장에 실제로 들어오는 금액</b>과 건당 순이익을 보여 줍니다.</p>
+<ul>
+<li><b>하루 20건 기준 월 순이익</b> — 30일로 계산합니다. 실제 영업일이 26일이면 그만큼 낮게 잡으세요.</li>
+<li><b>수수료율은 계약서 기준</b> — 배달앱은 요금제·거리·할인 부담 주체에 따라 다릅니다. 광고비는 별도로 넣는 것이 정확합니다.</li>
+<li><b>홀·포장과 비교</b> — 같은 메뉴를 매장에서 팔 때와 배달로 팔 때 순이익 차이를 계산해, 배달 전용 메뉴 가격을 정하는 데 쓰세요.</li>
+</ul>
+
+<div class="upsell">
+<div class="k">이 계산기와 같은 숫자를 매달 관리한다면</div>
+<h3>프리랜서 운영 OS 2027</h3>
+<p>고객·프로젝트·인보이스·시간을 한 화면에 모으고, 이번 달 수금·미수금·남은 판매 시간을 자동으로 봅니다. 대시보드 + 엑셀 7탭 + 노션 키트 + 플레이북 12장.</p>
+<div class="btns">
+<a class="btn" href="https://moneyarchivelab.gumroad.com/l/freelancer-operations-os-2027" rel="noopener">Gumroad $12</a>
+<a class="btn alt" href="https://ctee.kr/item/store/121483" rel="noopener">크티 12,900원</a>
+<a class="btn alt" href="https://moneyarchivelab.gumroad.com/l/ai-prompt-master-pack-100" rel="noopener">AI 프롬프트 100 · $9</a>
+</div></div>
+<div class="toolnav"><a href="/moneytools/margin.html">마진·수수료 계산기</a><a href="/moneytools/freelance-tax.html">프리랜서 3.3%·부가세 계산기</a><a href="/moneytools/loan.html">대출 상환·대환 계산기</a><a href="/moneytools/youtube.html">유튜브 수익 추정 계산기</a><a href="/moneytools/image.html">이미지 압축·리사이즈</a><a href="/moneytools/text-count.html">글자수·바이트 계산기</a><a href="/moneytools/dday.html">D-day·날짜 계산기</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">Gumroad</a><a href="https://ctee.kr/place/moneyarchivelab" rel="noopener">크티</a>
+<p>© 2026 MoneyArchiveLab. 계산 결과는 참고용이며, 세금·수수료·금리는 실제 계약 조건에 따라 달라집니다. 이 사이트는 입력값을 서버로 보내지 않습니다.</p>
+</div></footer>
+<script>
+function n(id){var v=document.getElementById(id).value.replace(/[^0-9.\-]/g,'');return parseFloat(v)||0;}
+function w(id,v){document.getElementById(id).textContent=v;}
+function money(v){return Math.round(v).toLocaleString('ko-KR')+'원';}
+function pct(v){return (v*100).toFixed(1)+'%';}
+
+function calc(){
+ var o=n('order'),fee=n('fee'),etc=n('etc'),dl=n('delivery'),cost=n('cost'),ad=n('ad');
+ var fees=o*(fee+etc)/100;
+ var net=o-fees-dl;
+ var profit=net-cost-ad;
+ var rate=o>0?profit/o:0;
+ w('fees',money(fees)); w('net',money(net)); w('profit',money(profit)); w('rate',pct(rate));
+ w('sub','주문 '+money(o)+' − 수수료 '+money(fees)+' − 배달비 '+money(dl)+' − 원가 '+money(cost)+' − 광고 '+money(ad));
+ w('month',money(profit*20*30));
+ var wr=document.getElementById('warn');
+ if(profit<0){wr.style.display='block';wr.textContent='이 구성에서는 배달 주문이 손해입니다. 배달 전용 가격을 올리거나, 할인·광고를 줄이는 계산을 해 보세요.';}
+ else if(rate<0.1){wr.style.display='block';wr.textContent='마진이 10% 아래입니다. 리뷰·재주문이 없는 주문은 남는 것이 거의 없습니다.';}
+ else {wr.style.display='none';}
+}
+calc();
+</script>
+</body></html>

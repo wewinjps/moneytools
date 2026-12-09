@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>글자수·바이트 계산기 — 무료 계산기 | 머니아카이브랩</title>
+<meta name="description" content="공백 포함·제외 글자수, 단어수, 바이트(EUC-KR/UTF-8)를 즉시 셉니다.">
+<link rel="canonical" href="https://wewinjps.github.io/moneytools/text-count.html">
+<meta property="og:title" content="글자수·바이트 계산기 — 무료 계산기 | 머니아카이브랩">
+<meta property="og:description" content="공백 포함·제외 글자수, 단어수, 바이트(EUC-KR/UTF-8)를 즉시 셉니다.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/moneytools/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"글자수·바이트 계산기","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/moneytools/"><span class="mark">MA</span><span><b>머니아카이브랩 무료 계산기</b><span>MoneyArchiveLab tools</span></span></a>
+<nav><a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">템플릿</a></nav>
+</div></header>
+<main class="wrap">
+<div class="hero"><div class="badge">무료 · 가입 없이 · 내 기기에서만 계산</div>
+<h1>글자수·바이트 계산기</h1><p>공백 포함·제외 글자수, 단어수, 바이트(EUC-KR/UTF-8)를 즉시 셉니다.</p></div>
+
+<div class="calc"><h2>글자수·바이트</h2>
+<label>텍스트</label>
+<textarea id="t" style="width:100%;min-height:180px;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit" oninput="calc()" placeholder="여기에 붙여넣으세요"></textarea>
+<div class="out"><div class="lab">공백 제외 글자수</div><div class="big" id="noSpace">0</div><div class="sub" id="sub"></div>
+<div class="split">
+<div>공백 포함<b id="withSpace">0</b></div>
+<div>단어수<b id="words">0</b></div>
+<div>바이트 (EUC-KR)<b id="euckr">0</b></div>
+<div>바이트 (UTF-8)<b id="utf8">0</b></div>
+</div></div>
+<div class="alert">네이버 블로그·스마트스토어 상세페이지는 EUC-KR 기준으로 바이트를 세는 경우가 있습니다. 한글 2바이트, 영문·숫자 1바이트가 기준입니다.</div>
+</div>
+<h2 class="sec">이 계산기가 하는 일</h2>
+<p>블로그 원고, 광고 카피, 상품 옵션명, 이모티콘 제안서까지 — 글자수 제한이 있는 곳은 많지만 기준이 제각각입니다. 여기서 <b>공백 포함·제외</b>와 <b>바이트</b>를 한 번에 확인하세요.</p>
+<ul>
+<li><b>EUC-KR</b> — 한글 2바이트, 영문·숫자·공백 1바이트. 국내 쇼핑몰·게시판에서 자주 씁니다.</li>
+<li><b>UTF-8</b> — 한글 3바이트. 대부분의 현대 사이트·API 기준입니다.</li>
+<li><b>단어수</b> — 영문 원고의 분량 기준(500단어 등)을 볼 때 씁니다.</li>
+</ul>
+
+<div class="upsell">
+<div class="k">이 계산기와 같은 숫자를 매달 관리한다면</div>
+<h3>프리랜서 운영 OS 2027</h3>
+<p>고객·프로젝트·인보이스·시간을 한 화면에 모으고, 이번 달 수금·미수금·남은 판매 시간을 자동으로 봅니다. 대시보드 + 엑셀 7탭 + 노션 키트 + 플레이북 12장.</p>
+<div class="btns">
+<a class="btn" href="https://moneyarchivelab.gumroad.com/l/freelancer-operations-os-2027" rel="noopener">Gumroad $12</a>
+<a class="btn alt" href="https://ctee.kr/item/store/121483" rel="noopener">크티 12,900원</a>
+<a class="btn alt" href="https://moneyarchivelab.gumroad.com/l/ai-prompt-master-pack-100" rel="noopener">AI 프롬프트 100 · $9</a>
+</div></div>
+<div class="toolnav"><a href="/moneytools/margin.html">마진·수수료 계산기</a><a href="/moneytools/delivery.html">배달앱 정산 계산기</a><a href="/moneytools/freelance-tax.html">프리랜서 3.3%·부가세 계산기</a><a href="/moneytools/loan.html">대출 상환·대환 계산기</a><a href="/moneytools/youtube.html">유튜브 수익 추정 계산기</a><a href="/moneytools/image.html">이미지 압축·리사이즈</a><a href="/moneytools/dday.html">D-day·날짜 계산기</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<a href="/moneytools/">전체 도구</a><a href="https://moneyarchivelab.gumroad.com" rel="noopener">Gumroad</a><a href="https://ctee.kr/place/moneyarchivelab" rel="noopener">크티</a>
+<p>© 2026 MoneyArchiveLab. 계산 결과는 참고용이며, 세금·수수료·금리는 실제 계약 조건에 따라 달라집니다. 이 사이트는 입력값을 서버로 보내지 않습니다.</p>
+</div></footer>
+<script>
+function n(id){var v=document.getElementById(id).value.replace(/[^0-9.\-]/g,'');return parseFloat(v)||0;}
+function w(id,v){document.getElementById(id).textContent=v;}
+function money(v){return Math.round(v).toLocaleString('ko-KR')+'원';}
+function pct(v){return (v*100).toFixed(1)+'%';}
+
+function calc(){
+ var t=document.getElementById('t').value;
+ var noSpace=t.replace(/\s/g,'').length;
+ var withSpace=t.length;
+ var words=t.trim()?t.trim().split(/\s+/).length:0;
+ var euckr=0, utf8=0;
+ for(var i=0;i<t.length;i++){
+   var c=t.charCodeAt(i);
+   euckr += (c<128?1:2);
+   utf8 += (c<128?1:(c<2048?2:3));
+ }
+ w('noSpace',noSpace.toLocaleString('ko-KR')); w('withSpace',withSpace.toLocaleString('ko-KR'));
+ w('words',words.toLocaleString('ko-KR')); w('euckr',euckr.toLocaleString('ko-KR')); w('utf8',utf8.toLocaleString('ko-KR'));
+ document.getElementById('sub').textContent='입력한 글자 ' + withSpace.toLocaleString('ko-KR') + '자';
+}
+calc();
+</script>
+</body></html>
