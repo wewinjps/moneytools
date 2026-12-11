@@ -370,9 +370,9 @@
     }
     btn.addEventListener('click', go);
     inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
-    ['pointerdown', 'keydown'].forEach(function (ev) {
-      gate.addEventListener(ev, function (e) { e.stopPropagation(); }, true);
-    });
+    /* 잠금 화면에서 일어난 포인터 입력이 뒤 페이지로 새지 않게만 막는다.
+       keydown 은 막지 않는다 — 캡처 단계에서 멈추면 입력칸의 Enter 처리가 죽는다. */
+    gate.addEventListener('pointerdown', function (e) { e.stopPropagation(); }, true);
   }
 
   /* ── 관리자 화면 ── */
