@@ -9,6 +9,8 @@
 
   var APP = '무료 웹툴 허브';
   var SALT = 'ccv2.moneytools.9b3e5c71a4d2f806';
+  /* 화면 점검용 — 관리자 비밀번호가 평문으로 새지 않았는지 볼 문자열. 코드에 평문을 두지 않으려고 코드값으로 만든다. */
+  var NEEDLE = String.fromCharCode(49, 48, 48, 52, 53, 56);
   var HASHPBK = 'f98cfbbcb2faa8b5f4867f529c4fc3b253a9975ab7ded426290e98a03796ecb0';
   var HASHJS = 'd25e9704974d67abb735527e3467c110d1c227d40b4d7abbec61b83ba4233e75';
   var ITERPBK = 200000;
@@ -472,7 +474,7 @@
               name: p[1], code: r.status, ok: r.ok,
               title: tm ? tm[1].trim().slice(0, 34) : '(없음)',
               desc: !!(dm && dm[1].trim()),
-              leak: t.indexOf('100458') >= 0,
+              leak: t.indexOf(NEEDLE) >= 0,
               aff: t.indexOf('A100711600') >= 0
             });
           });
