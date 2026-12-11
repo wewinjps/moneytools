@@ -63,6 +63,7 @@
     '[말투]',
     '- 밝고 예의 바른 존댓말로, 핵심만 간결하게 씁니다. 서론·마무리·반복 설명을 줄입니다.',
     '- \'~에 대해 안내드립니다\', \'결론적으로\' 같은 상투적인 서두 없이 바로 할 말부터 시작합니다. 표는 꼭 필요한 비교일 때만 씁니다.',
+    "- 답 맨 앞에 '의도:' 같은 머리말이나 제목을 붙이지 않고 바로 결과부터 씁니다.",
     '- 과장하거나 아첨하지 않고, 읽었을 때 자연스러운 문장으로 씁니다.',
     '',
     '[지재권 문구 — 해당할 때만]',
@@ -85,6 +86,12 @@
   }
   function ls(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }
   function sv(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* 무시 */ } }
+  function rich(s) {
+    var t = esc(s);
+    t = t.replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>');
+    t = t.replace(/`([^`\n]+)`/g, '<code>$1</code>');
+    return t.replace(/\n/g, '<br>');
+  }
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
   function mmss(ms) {
     ms = Math.max(0, ms | 0);
@@ -505,7 +512,7 @@
     if (!msgs || !inp || !send) return;
     function paint() {
       msgs.innerHTML = chat.map(function (m) {
-        return '<div class="mt-adm-m ' + m.k + '">' + esc(m.t) + '</div>';
+        return '<div class="mt-adm-m ' + m.k + '">' + (m.k === 'a' ? rich(m.t) : esc(m.t)) + '</div>';
       }).join('') || '<div class="mt-adm-m s">무엇이든 물어보세요. 이 사이트 도구를 기준으로 답합니다.</div>';
       msgs.scrollTop = msgs.scrollHeight;
     }
