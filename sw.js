@@ -2,7 +2,7 @@
    · 네트워크 우선: 항상 최신 페이지를 먼저 받고, 끊겼을 때만 캐시로 연다.
    · 입력값·계산 결과는 어디에도 저장하지 않는다(캐시는 페이지만).
 */
-const CACHE = 'moneytools-v1-i1212b-u1215b';
+const CACHE = 'moneytools-v1-i1212b-u1216p';
 const CORE = ['./', './index.html', './manifest.json', './icons/icon-192.png',
   './icons/icon-512.png', './icons/apple-touch-icon-180.png', './icon-install.js'];
 
