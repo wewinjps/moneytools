@@ -229,6 +229,8 @@
     s.textContent = [
       '.mt-adm-fab{display:inline-flex;align-items:center;gap:4px;border:1px solid rgba(148,163,184,.45);background:transparent;color:inherit;border-radius:8px;padding:3px 7px;font-size:11px;line-height:1;cursor:pointer;opacity:.65;margin-left:8px;vertical-align:middle}',
       '.mt-adm-fab:hover{opacity:1}',
+      '.mt-adm-door{position:fixed;left:10px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:8000;width:42px;height:42px;border-radius:50%;border:1px solid rgba(243,192,92,.6);background:rgba(18,14,7,.82);color:#f3c05c;font-size:18px;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}',
+      '.mt-adm-door:active{transform:translateY(1px)}',
       '.mt-adm-host{position:fixed;inset:0;z-index:2147483000;background:rgba(15,23,42,.72);display:flex;align-items:center;justify-content:center;padding:16px;font:14px/1.55 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#0f172a}',
       '.mt-adm-card{width:100%;max-width:380px;background:#fff;border-radius:16px;box-shadow:0 24px 60px rgba(2,6,23,.35);padding:20px 18px 16px}',
       '.mt-adm-card h2{margin:0 0 4px;font-size:16px;letter-spacing:-.02em}',
@@ -674,6 +676,16 @@
       b.setAttribute('aria-label', '관리자 모드');
       b.addEventListener('click', function (e) { e.preventDefault(); open(''); });
       foot.appendChild(b);
+    }
+    /* 첫 화면 바로 보이는 🔑 관리자 입구 버튼 (2026-12-27) — 푸터까지 내려가지 않아도 1회 입력으로 관리자 모드 */
+    if (!document.getElementById('mtAdmDoor')) {
+      var d = el('button', 'mt-adm-door', '🔑');
+      d.id = 'mtAdmDoor';
+      d.type = 'button';
+      d.setAttribute('aria-label', '관리자 입장');
+      d.title = '관리자 입장';
+      d.addEventListener('click', function (e) { e.preventDefault(); open(''); });
+      document.body.appendChild(d);
     }
     /* 로고 5회 연속 탭 (2.5초 안) */
     var n = 0, last = 0;
