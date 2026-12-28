@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Ma75WVr50a3rsbQ45PO2h+Gfgovd11juvY8xcAe7jWM='; style-src 'sha256-9afnM2aCejuy3CXFyCdRB3A7puDTTs6nFDbbXMLyyBc='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'; media-src 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5X9V5d+5efauSN+kwLSkNeVpazsuU9WZMIKJSfaJzDk='; style-src 'sha256-9afnM2aCejuy3CXFyCdRB3A7puDTTs6nFDbbXMLyyBc='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'; media-src 'none'; object-src 'none'">
 <title>Tap-to-Focus Desk Companion — MoneyArchiveLab</title>
 <meta name="description" content="A cozy focus timer with a pixel desk plant that grows with every session, 100% browser-synthesized ambience (rain, brown noise, soft wind, lo-fi chime), three themes, today's one-liners and a Zen mode. Free, offline, single HTML file — no sign-up, no tracking.">
 <meta name="theme-color" content="#131110">
@@ -588,7 +588,7 @@ body.zen .stats{ max-width: 460px; margin-left: auto; margin-right: auto; }
       <a href="https://wewinjps.github.io/moneytools/" target="_blank" rel="noopener">🧰 MoneyArchiveLab Free Tools Hub</a>
       <a href="https://moneyarchivelab.gumroad.com/l/freelance-client-project-os-2027" target="_blank" rel="noopener">📦 Freelance Client Project OS 2027</a>
       <a href="https://moneyarchivelab.gumroad.com/" target="_blank" rel="noopener">☕ Support &amp; more on Gumroad</a>
-      <a id="itchLink" href="#" target="_blank" rel="noopener" hidden>🎮 Play more on itch.io</a>
+      <a id="itchLink" href="#" target="_blank" rel="noopener" hidden>🎮 Support &amp; more on itch.io</a>
     </div>
     <p class="foot-note">Made with ☕ by MoneyArchiveLab · 100% free · your data never leaves this device (localStorage only).</p>
   </footer>
@@ -602,7 +602,7 @@ body.zen .stats{ max-width: 460px; margin-left: auto; margin-right: auto; }
   'use strict';
 
   /* ===================== CONFIG ===================== */
-  var ITCH_URL = '';
+  var ITCH_URL = 'https://moneyarchivelab.itch.io/';
   var CYCLE = 12;                       // focus sessions per harvest
   var NS = 'ttf.v1.';
   var K = { settings: NS + 'settings', progress: NS + 'progress', todos: NS + 'todos', timer: NS + 'timer' };
