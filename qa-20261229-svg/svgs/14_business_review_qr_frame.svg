@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="리뷰 및 QR 안내 프레임 카드 (빈 QR 박스)">
+  <title>리뷰 및 QR 안내 프레임 카드 (빈 QR 박스)</title>
+  <defs>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="badgeShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    
+  </defs>
+  
+  <rect width="1000" height="1000" fill="#FFFBF5"/>
+  <rect x="86" y="68" width="828" height="864" rx="40" fill="#FFFFFF" stroke="#FDE68A" stroke-width="4" filter="url(#softShadow)"/>
+
+  <!-- 5-star row -->
+  <polygon points="380.0,153.0 385.4,166.5 400.0,167.5 388.8,176.9 392.3,191.0 380.0,183.2 367.7,191.0 371.2,176.9 360.0,167.5 374.6,166.5" fill="#F59E0B"/><polygon points="440.0,153.0 445.4,166.5 460.0,167.5 448.8,176.9 452.3,191.0 440.0,183.2 427.7,191.0 431.2,176.9 420.0,167.5 434.6,166.5" fill="#F59E0B"/><polygon points="500.0,153.0 505.4,166.5 520.0,167.5 508.8,176.9 512.3,191.0 500.0,183.2 487.7,191.0 491.2,176.9 480.0,167.5 494.6,166.5" fill="#F59E0B"/><polygon points="560.0,153.0 565.4,166.5 580.0,167.5 568.8,176.9 572.3,191.0 560.0,183.2 547.7,191.0 551.2,176.9 540.0,167.5 554.6,166.5" fill="#F59E0B"/><polygon points="620.0,153.0 625.4,166.5 640.0,167.5 628.8,176.9 632.3,191.0 620.0,183.2 607.7,191.0 611.2,176.9 600.0,167.5 614.6,166.5" fill="#F59E0B"/>
+
+  <text x="500" y="268" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="52" font-weight="900" fill="#1F2937">리뷰 남기고 혜택 받기</text>
+  <text x="500" y="314" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="24" font-weight="600" fill="#EA580C">아래 QR 코드를 스캔해 주세요</text>
+
+  <!-- Empty QR Placeholder Box with modern viewfinder brackets -->
+  <rect x="330" y="360" width="340" height="340" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="10 8"/>
+  <!-- Corner viewfinder brackets -->
+  <g stroke="#1F2937" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M312,412 L312,356 Q312,342 326,342 L382,342"/>
+    <path d="M618,342 L674,342 Q688,342 688,356 L688,412"/>
+    <path d="M312,648 L312,704 Q312,718 326,718 L382,718"/>
+    <path d="M618,718 L674,718 Q688,718 688,704 L688,648"/>
+  </g>
+  <!-- Subtle label inside empty QR area -->
+  <text x="500" y="522" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="24" font-weight="700" fill="#94A3B8">여기에 QR 코드 삽입</text>
+  <text x="500" y="558" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="18" font-weight="500" fill="#CBD5E1">340 × 340 px 권장</text>
+
+  <!-- 3-step pills -->
+  <g transform="translate(0, 770)" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif">
+    <rect x="148" y="0" width="204" height="58" rx="29" fill="#FEF3C7"/>
+    <text x="250" y="37" text-anchor="middle" font-size="21" font-weight="700" fill="#92400E">1. 카메라 스캔</text>
+
+    <path d="M366,29 L384,29 M378,22 L386,29 L378,36" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="398" y="0" width="204" height="58" rx="29" fill="#FFEDD5"/>
+    <text x="500" y="37" text-anchor="middle" font-size="21" font-weight="700" fill="#9A3412">2. 리뷰 작성</text>
+
+    <path d="M616,29 L634,29 M628,22 L636,29 L628,36" fill="none" stroke="#EA580C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="648" y="0" width="204" height="58" rx="29" fill="#1F2937"/>
+    <text x="750" y="37" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">3. 혜택 확인</text>
+  </g>
+
+  <text x="500" y="886" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="19" font-weight="500" fill="#6B7280">소중한 후기는 매장 운영에 큰 힘이 됩니다</text>
+
+</svg>

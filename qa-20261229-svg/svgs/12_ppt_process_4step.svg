@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="PPT 4단계 프로세스 화살표 인포그래픽">
+  <title>PPT 4단계 프로세스 화살표 인포그래픽</title>
+  <defs>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="badgeShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    
+  </defs>
+  
+  <rect width="1200" height="800" fill="#FFFFFF"/>
+  <rect x="66" y="76" width="12" height="62" rx="6" fill="#2563EB"/>
+  <text x="98" y="108" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="40" font-weight="800" fill="#0F172A">4단계 프로세스 인포그래픽</text>
+  <text x="98" y="142" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="600" fill="#64748B" letter-spacing="3">PROCESS OVERVIEW · BUSINESS WORKFLOW</text>
+
+  
+  <g>
+    <path d="M66,224 L292,224 L324,274 L292,324 L66,324 Z" fill="#1E3A8A" filter="url(#badgeShadow)"/>
+    <text x="186" y="266" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="700" fill="#E0F2FE" letter-spacing="2">STEP 01</text>
+    <text x="186" y="302" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">기획 · 분석</text>
+
+    <rect x="72" y="352" width="240" height="280" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#softShadow)"/>
+    <rect x="72" y="352" width="240" height="10" rx="5" fill="#1E3A8A"/>
+    <circle cx="190" cy="428" r="42" fill="#F1F5F9"/>
+    <circle cx="186" cy="424" r="18" fill="none" stroke="#1E3A8A" stroke-width="5"/><line x1="199" y1="437" x2="212" y2="450" stroke="#1E3A8A" stroke-width="5" stroke-linecap="round"/>
+    <text x="192" y="514" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="26" font-weight="800" fill="#0F172A">기획 · 분석</text>
+    <text x="192" y="560" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">목표 정의 및</text>
+    <text x="192" y="592" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">핵심 요구사항 정리</text>
+  </g>
+  <g>
+    <path d="M340,224 L566,224 L598,274 L566,324 L340,324 L372,274 Z" fill="#2563EB" filter="url(#badgeShadow)"/>
+    <text x="472" y="266" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="700" fill="#E0F2FE" letter-spacing="2">STEP 02</text>
+    <text x="472" y="302" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">설계 · 구성</text>
+
+    <rect x="346" y="352" width="240" height="280" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#softShadow)"/>
+    <rect x="346" y="352" width="240" height="10" rx="5" fill="#2563EB"/>
+    <circle cx="464" cy="428" r="42" fill="#F1F5F9"/>
+    <rect x="444" y="408" width="16" height="16" rx="3" fill="#2563EB"/><rect x="468" y="408" width="16" height="16" rx="3" fill="#2563EB" opacity="0.65"/><rect x="444" y="432" width="16" height="16" rx="3" fill="#2563EB" opacity="0.65"/><rect x="468" y="432" width="16" height="16" rx="3" fill="#2563EB"/>
+    <text x="466" y="514" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="26" font-weight="800" fill="#0F172A">설계 · 구성</text>
+    <text x="466" y="560" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">구조 설계 및</text>
+    <text x="466" y="592" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">세부 일정 수립</text>
+  </g>
+  <g>
+    <path d="M614,224 L840,224 L872,274 L840,324 L614,324 L646,274 Z" fill="#0284C7" filter="url(#badgeShadow)"/>
+    <text x="746" y="266" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="700" fill="#E0F2FE" letter-spacing="2">STEP 03</text>
+    <text x="746" y="302" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">제작 · 실행</text>
+
+    <rect x="620" y="352" width="240" height="280" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#softShadow)"/>
+    <rect x="620" y="352" width="240" height="10" rx="5" fill="#0284C7"/>
+    <circle cx="738" cy="428" r="42" fill="#F1F5F9"/>
+    <circle cx="738" cy="428" r="20" fill="none" stroke="#0284C7" stroke-width="5" stroke-dasharray="10 6"/><circle cx="738" cy="428" r="8" fill="#0284C7"/>
+    <text x="740" y="514" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="26" font-weight="800" fill="#0F172A">제작 · 실행</text>
+    <text x="740" y="560" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">시안 제작 및</text>
+    <text x="740" y="592" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">실무 적용 진행</text>
+  </g>
+  <g>
+    <path d="M888,224 L1114,224 L1146,274 L1114,324 L888,324 L920,274 Z" fill="#0D9488" filter="url(#badgeShadow)"/>
+    <text x="1020" y="266" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="700" fill="#E0F2FE" letter-spacing="2">STEP 04</text>
+    <text x="1020" y="302" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">검토 · 완료</text>
+
+    <rect x="894" y="352" width="240" height="280" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#softShadow)"/>
+    <rect x="894" y="352" width="240" height="10" rx="5" fill="#0D9488"/>
+    <circle cx="1012" cy="428" r="42" fill="#F1F5F9"/>
+    <circle cx="1012" cy="428" r="22" fill="#0D9488"/><path d="M1002,429 L1010,437 L1024,420" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1014" y="514" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="26" font-weight="800" fill="#0F172A">검토 · 완료</text>
+    <text x="1014" y="560" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">최종 점검 및</text>
+    <text x="1014" y="592" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#475569">성과 공유 마무리</text>
+  </g>
+
+  <!-- Bottom progress line -->
+  <line x1="120" y1="704" x2="1080" y2="704" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="192" cy="704" r="10" fill="#1E3A8A"/>
+  <circle cx="466" cy="704" r="10" fill="#2563EB"/>
+  <circle cx="740" cy="704" r="10" fill="#0284C7"/>
+  <circle cx="1014" cy="704" r="10" fill="#0D9488"/>
+  <text x="600" y="748" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="18" font-weight="500" fill="#94A3B8">각 항목의 텍스트를 수정하여 기획서 · 발표자료에 바로 활용할 수 있습니다</text>
+
+</svg>

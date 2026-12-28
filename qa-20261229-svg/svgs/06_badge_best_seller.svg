@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="인기 BEST 리본 배지 4종 세트">
+  <title>인기 BEST 리본 배지 4종 세트</title>
+  <defs>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="badgeShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    
+  </defs>
+  
+  <rect width="1200" height="800" fill="#F8FAFC"/>
+  <text x="600" y="86" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="36" font-weight="800" fill="#0F172A">인기 (BEST) 리본 배지 4종 세트</text>
+  <text x="600" y="122" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="20" font-weight="500" fill="#64748B">대표 메뉴 · 베스트셀러 · 추천 상품 강조용 벡터 배지</text>
+
+  <rect x="80" y="156" width="500" height="270" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="620" y="156" width="500" height="270" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="80" y="458" width="500" height="270" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="620" y="458" width="500" height="270" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- (A) Rosette Medal with Ribbons -->
+  <g transform="translate(330, 276)" filter="url(#badgeShadow)">
+    <polygon points="-46,54 -14,54 -28,128 -48,108 -72,120" fill="#1E293B"/>
+    <polygon points="46,54 14,54 28,128 48,108 72,120" fill="#1E293B"/>
+    <circle cx="0" cy="0" r="82" fill="#CA8A04"/>
+    <circle cx="0" cy="0" r="70" fill="#EAB308" stroke="#FEF08A" stroke-width="3"/>
+    <text x="0" y="-2" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="38" font-weight="900" fill="#1E293B" letter-spacing="1">BEST</text>
+    <text x="0" y="30" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="22" font-weight="800" fill="#422006">인기 메뉴</text>
+  </g>
+
+  <!-- (B) Horizontal Banner Ribbon -->
+  <g transform="translate(870, 292)" filter="url(#badgeShadow)">
+    <polygon points="-196,-26 -140,-26 -140,46 -196,46 -174,10" fill="#881337"/>
+    <polygon points="196,-26 140,-26 140,46 196,46 174,10" fill="#881337"/>
+    <rect x="-150" y="-44" width="300" height="76" rx="8" fill="#BE123C"/>
+    <rect x="-138" y="-32" width="276" height="52" rx="4" fill="none" stroke="#FECDD3" stroke-width="2"/>
+    <text x="0" y="4" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="32" font-weight="900" fill="#FFFFFF" letter-spacing="1">BEST 대표 메뉴</text>
+  </g>
+
+  <!-- (C) Vertical Bookmark Ribbon with Crown -->
+  <g transform="translate(330, 594)" filter="url(#badgeShadow)">
+    <polygon points="-76,-106 76,-106 76,102 0,68 -76,102" fill="#1E3A8A"/>
+    <polygon points="-64,-94 64,-94 64,84 0,55 -64,84" fill="none" stroke="#93C5FD" stroke-width="2.5"/>
+    <!-- Geometric crown -->
+    <polygon points="-28,-46 -28,-66 -12,-54 0,-72 12,-54 28,-66 28,-46" fill="#FACC15"/>
+    <text x="0" y="2" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="38" font-weight="900" fill="#FFFFFF" letter-spacing="1">BEST</text>
+    <text x="0" y="34" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="22" font-weight="700" fill="#DBEAFE">주문 1위</text>
+  </g>
+
+  <!-- (D) Rounded Shield Badge -->
+  <g transform="translate(870, 594)" filter="url(#badgeShadow)">
+    <path d="M-96,-88 L96,-88 L96,6 Q96,74 0,104 Q-96,74 -96,6 Z" fill="#18181B"/>
+    <path d="M-82,-74 L82,-74 L82,4 Q82,62 0,88 Q-82,62 -82,4 Z" fill="none" stroke="#F59E0B" stroke-width="4"/>
+    <text x="0" y="-14" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="22" font-weight="700" fill="#FBBF24" letter-spacing="3">TOP PICK</text>
+    <text x="0" y="32" text-anchor="middle" font-family="'Noto Sans KR', 'Noto Sans CJK KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif" font-size="40" font-weight="900" fill="#FFFFFF">인기 추천</text>
+  </g>
+
+</svg>
